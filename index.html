@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy – Speech-to-Text</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Voxly AI Voice Notes</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.7;color:#1a1a2e;background:#f8f9fc;padding:2rem 1rem}
@@ -22,72 +22,43 @@ strong{color:#1a1a2e}
 </style>
 </head>
 <body>
-<div class="container">
-<h1>Privacy Policy</h1>
-<p class="date">Effective date: March 28, 2026</p>
+<main class="container">
+<h1>Voxly AI Voice Notes Privacy Policy</h1>
+<p class="date">Last updated <time datetime="2026-11-27">27 November 2026</time></p>
 
-<p>This privacy policy describes how the <strong>Speech-to-Text</strong> Android application ("App") handles your information. We are committed to protecting your privacy and being transparent about our practices.</p>
+<p>This policy explains how homeDesignia handles information in the Voxly AI Voice Notes Android app, available on Google Play under package name <code>wekk.app</code>.</p>
 
-<div class="highlight"><strong>Key point:</strong> All speech recognition happens entirely on your device. Your audio and transcripts are never sent to our servers.</div>
+<h2>Speech, files, and transcripts</h2>
+<p>Voxly processes your microphone audio and the audio or video files you choose to import on your device. Speech recognition and optional transcription refinement run on your device after the required models have been installed. Voxly does not send microphone audio, imported files, transcript content, or voice-keyboard dictation to our servers or to advertising partners for processing.</p>
+<p>Saved transcripts, any retained recording audio, installed models, and app preferences are kept in app storage. Temporary audio may be kept while processing or refinement is underway. Your audio retention setting affects whether Voxly keeps audio alongside your saved transcripts. The optional Voxly voice keyboard puts dictated text into the field you choose. When you insert, export, copy, or share text or files, the destination you choose may handle that content according to its own privacy practices.</p>
 
-<h2>1. Information We Do Not Collect</h2>
-<p>The App performs all speech-to-text processing locally on your device using offline language models. We do <strong>not</strong> collect, store, or transmit:</p>
-<ul>
-<li>Audio recordings or microphone input</li>
-<li>Transcribed text or transcript history</li>
-<li>Personal information or identifiers</li>
-<li>Contacts, location, or browsing data</li>
-<li>Keyboard input when using the SpeechToText keyboard</li>
-</ul>
+<h2>Network access and permissions</h2>
+<p>Voxly can connect to Vosk’s model host and Hugging Face to download speech models, and to Google Play to obtain supported components. These providers may receive ordinary connection information such as your IP address and the file requested.</p>
+<p>The microphone is used when you start recording or voice dictation. Android’s file picker gives Voxly access to the files you select. If you enable Floating Mic, Voxly uses permission to display its shortcut over other apps. The shortcut itself does not record. Notifications may show the status of activities such as model downloads, recording, or Floating Mic.</p>
 
-<h2>2. On-Device Data</h2>
-<p>The following data is created and stored <strong>only on your device</strong>:</p>
-<ul>
-<li><strong>Transcripts:</strong> All transcribed text is saved locally in the app's private database and is never transmitted off the device.</li>
-<li><strong>Audio recordings:</strong> If you choose to save recordings, they are stored locally on your device.</li>
-<li><strong>App preferences:</strong> Settings such as your chosen language model and display preferences are stored locally.</li>
-</ul>
-<p>You can delete your transcripts and recordings at any time from within the App.</p>
+<h2>Advertising and advertising partners</h2>
+<p>Some versions of Voxly use Google AdMob and the Google Mobile Ads SDK to deliver and measure ads. Ad availability depends on the build, region, and privacy choices. When a build has ad requests disabled, Voxly can still contact Google to check which consent or privacy options apply.</p>
+<p>When ads are requested, Google and enabled mediation partners may receive or use your IP address, approximate location inferred from your IP address, Android advertising ID and other device or app identifiers, device and app information, ad views and interactions, diagnostics, and privacy choices. Google and its partners use this information to deliver ads, measure performance, prevent fraud and abuse, and, where permitted, personalize ads. The SDKs may store or read identifiers and consent information on your device. In ad content displayed on the web, advertising providers may also use cookies or similar technologies.</p>
+<p>AdMob may send eligible ad requests to enabled mediation providers such as Unity Ads or Meta Audience Network. The list presented in an applicable consent message identifies the providers for that configuration. These providers handle ad data under their own policies.</p>
+<p>Read how these providers handle information. <a href="https://policies.google.com/technologies/partner-sites">Google data use on partner apps</a> · <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a> · <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></p>
 
-<h2>3. Network Access</h2>
-<p>The App requires network access <strong>only</strong> to download speech recognition language models from the Vosk project servers. No personal data, audio, or transcribed content is sent during these downloads. Once a model is downloaded, the App works fully offline.</p>
+<h2>Consent and privacy choices</h2>
+<p>Voxly uses Google’s User Messaging Platform (UMP) to check whether a privacy message is needed and to present and record applicable choices. Where the European regulations message is available for users in the EEA, United Kingdom, and Switzerland, you can choose <strong>Consent</strong>, <strong>Do not consent</strong>, or <strong>Manage options</strong>. Refusing advertising consent does not stop you from transcribing, editing, or exporting in Voxly.</p>
+<p>When Google provides a privacy-options form, go to <strong>Settings → Ads and privacy</strong> in Voxly to review, change, or withdraw your choices. The app shows a status message when a form is unavailable. You can also manage your advertising identifier in Android’s privacy settings and control Google ad personalization through <a href="https://myadcenter.google.com/">My Ad Center</a>. These Android and Google account controls apply to their respective settings.</p>
 
-<h2>4. Crash Reporting (Optional)</h2>
-<p>If configured, the App may use Sentry for anonymous crash and error reporting. This data includes:</p>
-<ul>
-<li>Device model and OS version</li>
-<li>App version and crash stack traces</li>
-<li>General performance metrics</li>
-</ul>
-<p>Crash reports <strong>do not</strong> include any audio, transcripts, or personally identifiable information. This feature is optional and serves solely to help us improve App stability.</p>
+<h2>Crash diagnostics and support</h2>
+<p>In builds configured for crash reporting, Voxly can send diagnostic information such as app version, device and Android version, and error or crash stack traces to Sentry to help diagnose problems. Voxly configures Sentry to disable sending default personally identifying information. Voxly does not intentionally include recordings, imported files, or transcript content in these reports. <a href="https://sentry.io/privacy/">Sentry Privacy Policy</a></p>
+<p>If you email support, we use your email address and the information you choose to provide to respond and resolve your request. Include only what is needed to explain the issue.</p>
 
-<h2>5. Permissions</h2>
-<p>The App requests the following permissions:</p>
-<ul>
-<li><strong>Microphone:</strong> Required for live speech-to-text transcription. Audio is processed entirely on-device.</li>
-<li><strong>Internet:</strong> Used solely to download language models.</li>
-<li><strong>Notifications:</strong> Used to inform you about model download progress.</li>
-</ul>
+<h2>Retention, deletion, and your rights</h2>
+<p>You can delete saved transcripts in the Library or use <strong>Settings → Privacy and storage → Clear saved transcripts</strong>. Clearing saved transcripts also clears associated retained audio where it is no longer referenced. Exports, original files imported from elsewhere, and copies shared to another app stay in the locations you chose. Manage those copies through the corresponding app or storage provider. Android’s app storage controls can remove remaining local app data.</p>
+<p>Advertising and consent providers retain information according to their policies. Subject to applicable law, you may request access, correction, or deletion of personal data we handle, object to or restrict certain processing, withdraw consent, or contact your data protection authority. Use the contact below for requests about our handling of information.</p>
 
-<h2>6. Third-Party Services</h2>
-<p>The App uses the following third-party components:</p>
-<ul>
-<li><strong>Vosk:</strong> Open-source speech recognition engine that runs locally on-device. Vosk servers are contacted only to download language model files.</li>
-<li><strong>Sentry (optional):</strong> Anonymous crash reporting service. No personal data is shared.</li>
-</ul>
+<h2>Children’s privacy</h2>
+<p>Voxly is not directed to children under 13. If you believe a child sent us personal information, contact us so we can review and address it.</p>
 
-<h2>7. Children's Privacy</h2>
-<p>The App does not knowingly collect any personal information from children under 13. Since the App does not collect personal data from any user, it is safe for use by all ages.</p>
-
-<h2>8. Data Security</h2>
-<p>Since your data never leaves your device, it is protected by your device's built-in security measures, including device encryption and app sandboxing provided by Android.</p>
-
-<h2>9. Changes to This Policy</h2>
-<p>We may update this privacy policy from time to time. Any changes will be reflected by updating the "Effective date" at the top of this page. We encourage you to review this policy periodically.</p>
-
-<h2>10. Contact Us</h2>
-<p>If you have any questions about this privacy policy, please contact us at:</p>
-<p><a href="mailto:shezadamanulla@gmail.com">shezadamanulla@gmail.com</a></p>
-</div>
+<h2>Policy changes and contact</h2>
+<p>We publish updates to this policy on this page. For privacy questions or requests, email <a href="mailto:shezadamanulla@gmail.com">shezadamanulla@gmail.com</a>.</p>
+</main>
 </body>
 </html>
